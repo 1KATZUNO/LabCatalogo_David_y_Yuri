@@ -1,0 +1,9 @@
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+vendor/
+node_modules/
+.phpunit.result.cache
